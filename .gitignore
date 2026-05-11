@@ -1,0 +1,10 @@
+*.log
+*.exe
+*.processing
+*.zip
+*.spec
+build/
+bin/
+dumps/
+__pycache__/
+link.txt
